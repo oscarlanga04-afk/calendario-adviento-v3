@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>24 Días Contigo · v3.0 🎄</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="snow-canvas"></canvas>
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- Pantalla de bienvenida con corazón gigante -->
+  <div id="welcome-screen" class="welcome-screen">
+    <button id="heart-btn" class="heart-btn" aria-label="Entrar al calendario">
+      <svg viewBox="0 0 32 29.6" class="giant-heart">
+        <path d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,9.5,11.9,16,21.2
+        c6.1-9.3,16-12.1,16-21.2C32,3.8,28.2,0,23.6,0z"/>
+      </svg>
+      <span class="heart-label">Pulsa aquí, mi amor</span>
+    </button>
+  </div>
+
+  <header class="hero">
+    <div class="top-bar">
+      <span class="badge">1 – 24 de Diciembre</span>
+      <button id="bgm-toggle" class="icon-btn" title="Hilo musical de fondo" aria-label="Hilo musical">🎵</button>
+      <button id="sound-toggle" class="icon-btn" title="Activar/silenciar sonido" aria-label="Sonido">🔊</button>
+      <button id="admin-reset-btn" class="admin-reset hidden" title="Resetear progreso local">Reset (Admin)</button>
+    </div>
+
+    <h1>24 Días Contigo</h1>
+    <p class="subtitle">Un pequeño detalle para cada día hasta Nochebuena ✨</p>
+
+    <div class="progress-box">
+      <span id="progress-text">0 / 24 sorpresas abiertas</span>
+      <div class="progress-bar">
+        <div id="progress-fill"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Banner especial al completar los 24 días -->
+  <section id="completion-banner" class="completion-banner hidden" aria-live="polite">
+    <div class="completion-card">
+      <span class="completion-tag">✨ 24 / 24 COMPLETADOS ✨</span>
+      <h2>¡Has abierto todos los días de diciembre!</h2>
+      <p>Gracias por acompañarme en cada uno de estos días. Lo nuestro sigue escribiéndose mucho más allá de este calendario.</p>
+      <button id="open-finale-btn" class="action-btn btn-quiz" type="button">
+        💌 Leer dedicatoria final
+      </button>
+    </div>
+  </section>
+
+  <main class="grid-container" id="calendar-grid"></main>
+
+  <div id="modal-overlay" class="modal-overlay hidden">
+    <div class="modal-card">
+      <button id="close-modal" class="close-btn" aria-label="Cerrar">&times;</button>
+      <div class="modal-header">
+        <span id="modal-day-badge" class="day-pill">Día 1</span>
+        <span id="modal-type-icon" class="type-icon">💌</span>
+      </div>
+      <h2 id="modal-title">Título</h2>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
