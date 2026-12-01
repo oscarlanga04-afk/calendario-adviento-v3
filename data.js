@@ -80,7 +80,7 @@ const DAYS_DATA = [
     title: "Mini-reto vuestro",
     question: "¿Qué día de octubre se hizo oficial lo nuestro?",
     acceptedAnswers: ["14 de octubre", "14 octubre", "14/10", "14-10", "14"],
-    secretMessage: "¡Booooom, acertaste! Ya me extrañaba que fallaras en esta. Hoy te has ganado un aplauso y un 'te quiero' extra por lista. Ahora en serio, qué bien sienta tenerte así de cerca, preciosa. Te amo con locura."
+    secretMessage: "¡Booooom, acertaste! Ya me extrañaba que fallaras en esta. Hoy te has ganado un aplauso y un 'te amoo' extra por lista. Ahora en serio, qué bien sienta tenerte así de cerca, preciosa. Te amo con locura."
   },
   {
     day: 10,
